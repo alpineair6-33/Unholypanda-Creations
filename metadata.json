@@ -1,0 +1,6 @@
+{
+  "name": "SpaceMeasure",
+  "description": "AR camera room measuring app that captures length, width, and height to calculate square footage and volume, save sessions with camera snapshots, and export PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
